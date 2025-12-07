@@ -5,6 +5,7 @@
     nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-unstable";
     a.url = "github:adrian-gierakowski/nix-flake-input-a";
     b.url = "github:adrian-gierakowski/nix-flake-input-b";
+    b.inputs.nixpkgs.follows = "a/nixpkgs";
   };
 
   outputs =
